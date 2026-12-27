@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Repository Consolidated:** Active development and prebuilt Windows x64 IDA Pro 9.5+ binaries have moved to [**ProximaV/ida-suite**](https://github.com/ProximaV/ida-suite) (see [$(System.Collections.DictionaryEntry.Value)](https://github.com/ProximaV/ida-suite/tree/main/architectures/kirk/kirk) and [**Releases**](https://github.com/ProximaV/ida-suite/releases)).
+
 # KIRK Processor Module for IDA Pro
 
 An IDA Pro processor module (`PLFM_KIRK`, processor short name `KIRK`) for disassembling and analyzing the internal mask-ROM firmware of the PSP **KIRK** cryptographic coprocessor (`Star Trek PSP Processors: KIRK big endian`).
